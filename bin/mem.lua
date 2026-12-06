@@ -1,0 +1,3 @@
+-- /bin/mem.lua: show free memory
+local sys = ...
+say(("RAM: %d of %d bytes free"):format(sys.free(), sys.total()))

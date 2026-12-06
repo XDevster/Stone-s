@@ -1,0 +1,3 @@
+-- /bin/pwd.lua: show the current folder
+local sys = ...
+say(sys.cwd)

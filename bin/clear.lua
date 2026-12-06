@@ -1,0 +1,3 @@
+-- /bin/clear.lua: очистить экран
+local sys = ...
+sys.term.clear()

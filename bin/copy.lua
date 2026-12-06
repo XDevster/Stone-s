@@ -1,0 +1,3 @@
+-- /bin/copy.lua: same as cp
+local sys, args = ...
+sys.loadfile("/bin/cp.lua")(sys, args)

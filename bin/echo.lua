@@ -1,0 +1,3 @@
+-- /bin/echo.lua: echo <text>
+local sys, args = ...
+say(table.concat(args, " "))
